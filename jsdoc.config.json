@@ -1,0 +1,29 @@
+{
+  "source": {
+    "include": [
+      "./backend/server.js",
+      "./backend/routes/",
+      "./backend/config/",
+      "./backend/middleware/"
+    ],
+    "includePattern": "\\.(js|jsx)$",
+    "exclude": [
+      "./backend/node_modules/"
+    ]
+  },
+  "opts": {
+    "destination": "./docs/backend/",
+    "recurse": true,
+    "readme": "./backend/README.md"
+  },
+  "plugins": [
+    "plugins/markdown"
+  ],
+  "templates": {
+    "cleverLinks": false,
+    "monospaceLinks": false
+  },
+  "metadata": {
+    "title": "Eventify Backend API Documentation"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Eventify - Your Event, Simplified",
+  "description": "A modern, sleek platform for discovering, creating, and managing events. Eventify provides seamless ticketing and powerful tools for organizers and a beautiful experience for attendees.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
