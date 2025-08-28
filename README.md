@@ -1,19 +1,19 @@
 # Eventify - Your Event, Simplified
 
-## Deskripsi
+## Description
 
-Eventify adalah platform modern dan elegan untuk menemukan, membuat, dan mengelola event. Eventify menyediakan sistem tiket yang seamless dan tools yang powerful untuk organizer serta pengalaman yang indah untuk attendees.
+Eventify is a modern and elegant platform for discovering, creating, and managing events. Eventify provides a seamless ticketing system and powerful tools for organizers, as well as a wonderful experience for attendees.
 
-## Fitur Utama
+## Key Features
 
-- 🎫 Sistem manajemen tiket multi-tier
+- 🎫 Multi-tier ticket management system
 - 👥 Role-based access control (Admin, Promoter, Customer)
-- 💳 Integrasi pembayaran
-- 📊 Dashboard analytics dan reporting
-- 🔐 Autentikasi JWT yang aman
+- 💳 Payment integration
+- 📊 Analytics and reporting dashboard
+- 🔐 Secure JWT authentication
 - 📱 Responsive design
 
-## Teknologi yang Digunakan
+## Technology Used
 
 - **Frontend:** React 19, TypeScript, Vite
 - **Backend:** Node.js, Express.js
@@ -21,13 +21,13 @@ Eventify adalah platform modern dan elegan untuk menemukan, membuat, dan mengelo
 - **Authentication:** JWT
 - **UI Libraries:** Framer Motion, Recharts
 
-## Instalasi dan Setup
+## Installation and Setup
 
 ### Prerequisites
 
-- Node.js (v18 atau lebih tinggi)
+- Node.js (v18 or higher)
 - MySQL Server
-- npm atau yarn
+- npm or yarn
 
 ### Frontend Setup
 
@@ -51,13 +51,13 @@ cd backend
 node setup-db.js
 ```
 
-## Dokumentasi
+## Documentation
 
 - [Frontend Documentation](./docs/index.html)
 - [Backend API Documentation](./docs/backend/index.html)
 - [Database Schema](./backend/database/schema.sql)
 
-## Scripts Dokumentasi
+## Scripts Documentation
 
 ```bash
 # Generate TypeScript documentation
@@ -70,7 +70,7 @@ npm run docs:jsdoc
 npm run docs:serve
 ```
 
-## Struktur Project
+## Structure Project
 
 ```
 eventify/
